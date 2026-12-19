@@ -1,0 +1,17 @@
+[
+    {
+        "filename":  "tiny-decoder.int8.onnx",
+        "sizebytes":  89846458,
+        "sha256":  "4f35a102081f83cb7b5d2c3f499fff8a04965b06ccf798c34cba6fb9a122701a"
+    },
+    {
+        "filename":  "tiny-encoder.int8.onnx",
+        "sizebytes":  12926470,
+        "sha256":  "ca281e4dbe6cb00e8e98524f500d1dac4fbb61fcd99c446313625ec424635660"
+    },
+    {
+        "filename":  "tiny-tokens.txt",
+        "sizebytes":  866987,
+        "sha256":  "febeed8e568f92d9ca984580bc2e6b605b867dc5ba4486f9646de381b44a8226"
+    }
+]

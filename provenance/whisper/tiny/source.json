@@ -1,0 +1,15 @@
+{
+    "model":  "whisper-tiny",
+    "provider":  "OpenAI",
+    "multilingual":  true,
+    "checkpoint":  "tiny.pt",
+    "source":  "https://openaipublic.azureedge.net/main/whisper/models/65147644a518d12f04e32d6f3b26facc3f8dd46e5390956a9424a650c0ce22b9/tiny.pt",
+    "sha256":  "65147644a518d12f04e32d6f3b26facc3f8dd46e5390956a9424a650c0ce22b9",
+    "license":  "MIT",
+    "whisperversion":  "20250625",
+    "pythonversion":  "3.11.9",
+    "quantization":  "int8",
+    "converter":  "k2-fsa/sherpa-onnx",
+    "converterrevision":  "5c2d86aa783709481a41b3a118e9faf75b67c11a",
+    "generateddate":  "2026-12-20"
+}
