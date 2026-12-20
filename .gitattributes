@@ -1,0 +1,2 @@
+# Preserve exact model asset bytes for integrity verification.
+assets/** -text
