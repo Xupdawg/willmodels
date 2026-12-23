@@ -1,0 +1,13 @@
+{
+    "modelid":  "zipformer-en-20m",
+    "family":  "zipformer",
+    "variant":  "en-20m",
+    "language":  "en",
+    "quantization":  "int8",
+    "license":  "Apache-2.0",
+    "publisher":  "csukuangfj",
+    "source":  "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-en-20M-2023-02-17",
+    "revision":  "d42f2d9f7ca24806fb667456a18a9f1b60f70d16",
+    "originalmodel":  "https://huggingface.co/desh2608/icefall-asr-librispeech-pruned-transducer-stateless7-streaming-small",
+    "modified":  false
+}
