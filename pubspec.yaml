@@ -14,3 +14,4 @@ flutter:
   assets:
     - assets/whisper/tiny/
     - assets/zipformer/en-20m/
+    - assets/cohere/nano-q4-auto/
