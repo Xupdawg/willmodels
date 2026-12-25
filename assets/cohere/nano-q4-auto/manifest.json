@@ -1,0 +1,73 @@
+{
+  "model": "cohere-transcribe-2.0-nano-earshot-q4-sherpa-auto",
+  "sherpa_version_tested": "2.0.4",
+  "language_mode": "automatic; ignores recognizer language setting after its validation",
+  "source": "https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4",
+  "source_revision": "9cc0018099d977756fb517f2f03c118a7661b661",
+  "files": {
+    "decoder-01.onnx.data": {
+      "bytes": 23678976,
+      "sha256": "179a249cf8db9cf12f7c9b42776344eb379c10ff751c27ba09e4cffab87db114"
+    },
+    "decoder-02.onnx.data": {
+      "bytes": 21528576,
+      "sha256": "c2bdddc611472ad0abbe8dcebd2904380dcbf846544e63bd00495b20bb6c75cb"
+    },
+    "decoder-03.onnx.data": {
+      "bytes": 9699328,
+      "sha256": "47365c761d431c11f6fc6e1a65dd07b2ef31cef02b772024f65e2d37085618f5"
+    },
+    "decoder.onnx": {
+      "bytes": 40946,
+      "sha256": "f463bafa9636c4a43f4babb83b49b1f1f23439e45152e47f942546313518e876"
+    },
+    "encoder-01.onnx.data": {
+      "bytes": 23736832,
+      "sha256": "74fff9455957eb34c738ac9a7e66bba2ac57f6ccbbb4c24f8513c2b8ed5f1775"
+    },
+    "encoder-02.onnx.data": {
+      "bytes": 23187456,
+      "sha256": "c8802ee8263bce9dcf7f6d30a18f6eee11d1f90c7b5a72dcd81bd723798d339f"
+    },
+    "encoder-03.onnx.data": {
+      "bytes": 23528448,
+      "sha256": "2e5f38370a72dfdaba346230c4bb677598c6fb4e551af03edb735b361baa44e9"
+    },
+    "encoder-04.onnx.data": {
+      "bytes": 23528448,
+      "sha256": "65215e0a38280d41ee90d43052b270f8ef73414fecbba9c8b5a23d692e3a3214"
+    },
+    "encoder-05.onnx.data": {
+      "bytes": 23869440,
+      "sha256": "fff0af01bad57025a96f294111f90eac047276111731209a4674bed1267ed5c6"
+    },
+    "encoder-06.onnx.data": {
+      "bytes": 23869440,
+      "sha256": "90c354784e91927ac3347d8c4ee3d1a85612a257d37b3d9f483ce8af5fb2af91"
+    },
+    "encoder-07.onnx.data": {
+      "bytes": 23528448,
+      "sha256": "3abe43b57617fbeb08e553bba0f328dacec781c288da02a8f964d47fc17a471a"
+    },
+    "encoder-08.onnx.data": {
+      "bytes": 23528448,
+      "sha256": "a8005498e45c2d5d78cc0b75d9e58a4af285eb79a64c07898711f8884931827f"
+    },
+    "encoder-09.onnx.data": {
+      "bytes": 23793664,
+      "sha256": "dc87d80f127f6b2a5e831d04e2305c29adc8d4bf02daf61ba0d48eb2bcef19ca"
+    },
+    "encoder-10.onnx.data": {
+      "bytes": 606208,
+      "sha256": "d3204aa0c8bcf60ebd04ab3a7ea76b1fe066e95ebe609e2960df7161e7f425dd"
+    },
+    "encoder.onnx": {
+      "bytes": 725407,
+      "sha256": "2b434b498be94c9078d7f587050a6cf713e6140570da7bde434ab1c0a02d2cf1"
+    },
+    "tokens.txt": {
+      "bytes": 207432,
+      "sha256": "21ab6cd6f8e45f78021764f2e904e66434ff3a82508463a7f0a218eada320899"
+    }
+  }
+}
